@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-cream font-sans text-choc antialiased; overflow-x: clip; }
+:focus-visible { outline: 3px solid #C93662; outline-offset: 3px; }
+.float { animation: float 7s ease-in-out infinite; }
+@keyframes float { 50% { translate: 0 -10px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .float { animation: none; } }
